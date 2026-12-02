@@ -1,5 +1,7 @@
 .env
+.envrc
 clothes.json
 wardrobe/
 wardrobe_images/
 __pycache__/
+*.pyc
